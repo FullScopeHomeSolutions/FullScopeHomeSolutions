@@ -195,7 +195,7 @@ footer{padding:30px 6vw;border-top:2px solid var(--line);display:flex;justify-co
       <div class="body">
         <h3>Cleaning</h3>
         <p>Deep, standard, move-out, move-in + add-ons.</p>
-        <div class="price">from $150</div>
+        <div class="price">Free quote</div>
         <button onclick="openModal('cleaning')">Book Now</button>
       </div>
     </div>
@@ -305,7 +305,7 @@ footer{padding:30px 6vw;border-top:2px solid var(--line);display:flex;justify-co
           <button class="option-btn" onclick="selectCategory('handyman')">Handyman <span class="p">from $75/hr</span></button>
           <button class="option-btn" onclick="selectCategory('painting')">Painting <span class="p">$1.5–2.5/sq ft</span></button>
           <button class="option-btn" onclick="selectCategory('furniture')">Furniture Assembly <span class="p">$55–90</span></button>
-          <button class="option-btn" onclick="selectCategory('cleaning')">Cleaning <span class="p">from $150</span></button>
+          <button class="option-btn" onclick="selectCategory('cleaning')">Cleaning</button>
         </div>
       </div>
 
@@ -400,19 +400,19 @@ footer{padding:30px 6vw;border-top:2px solid var(--line);display:flex;justify-co
       <div class="step" data-step="cleaning-type">
         <div class="step-label">Cleaning — what type?</div>
         <div class="option-list">
-          <button class="option-btn" onclick="setCleaningType('Standard cleaning','$120–300')">Standard Cleaning <span class="p">$120–300</span></button>
-          <button class="option-btn" onclick="setCleaningType('Deep cleaning','from $180')">Deep Cleaning <span class="p">from $180</span></button>
-          <button class="option-btn" onclick="setCleaningType('Move-in cleaning','from $160')">Move-In <span class="p">from $160</span></button>
-          <button class="option-btn" onclick="setCleaningType('Move-out cleaning','from $160')">Move-Out <span class="p">from $160</span></button>
-          <button class="option-btn" onclick="setCleaningType('Post-construction','from $280')">Post-Construction <span class="p">from $280</span></button>
-          <button class="option-btn" onclick="setCleaningType('Carpet & upholstery','from $50')">Carpet & Upholstery <span class="p">from $50</span></button>
-          <button class="option-btn" onclick="setCleaningType('Appliances (oven/fridge/microwave/dishwasher)','from $25')">Appliances (oven, fridge, etc.) <span class="p">from $25</span></button>
-          <button class="option-btn" onclick="setCleaningType('After-party cleaning','from $155')">After-Party Cleaning <span class="p">from $155</span></button>
-          <button class="option-btn" onclick="setCleaningType('Airbnb / guest turnover','from $90')">Airbnb / Guest Turnover <span class="p">from $90</span></button>
-          <button class="option-btn" onclick="setCleaningType('Hoarder / heavy-duty','from $600')">Hoarder / Heavy-Duty <span class="p">from $600</span></button>
-          <button class="option-btn" onclick="setCleaningType('Pressure washing','from $150')">Pressure Washing <span class="p">from $150</span></button>
-          <button class="option-btn" onclick="setCleaningType('Commercial cleaning (office)','from $150')">Commercial Cleaning (Office) <span class="p">from $150</span></button>
-          <button class="option-btn" onclick="setCleaningType('Pre-sale cleaning','quote on request')">Pre-Sale Cleaning <span class="p">quote on request</span></button>
+          <button class="option-btn" onclick="setCleaningType('Standard cleaning','Free quote')">Standard Cleaning</button>
+          <button class="option-btn" onclick="setCleaningType('Deep cleaning','Free quote')">Deep Cleaning</button>
+          <button class="option-btn" onclick="setCleaningType('Move-in cleaning','Free quote')">Move-In</button>
+          <button class="option-btn" onclick="setCleaningType('Move-out cleaning','Free quote')">Move-Out</button>
+          <button class="option-btn" onclick="setCleaningType('Post-construction','Free quote')">Post-Construction</button>
+          <button class="option-btn" onclick="setCleaningType('Carpet & upholstery','Free quote')">Carpet & Upholstery</button>
+          <button class="option-btn" onclick="setCleaningType('Appliances (oven/fridge/microwave/dishwasher)','Free quote')">Appliances (oven, fridge, etc.)</button>
+          <button class="option-btn" onclick="setCleaningType('After-party cleaning','Free quote')">After-Party Cleaning</button>
+          <button class="option-btn" onclick="setCleaningType('Airbnb / guest turnover','Free quote')">Airbnb / Guest Turnover</button>
+          <button class="option-btn" onclick="setCleaningType('Hoarder / heavy-duty','Free quote')">Hoarder / Heavy-Duty</button>
+          <button class="option-btn" onclick="setCleaningType('Pressure washing','Free quote')">Pressure Washing</button>
+          <button class="option-btn" onclick="setCleaningType('Commercial cleaning (office)','Free quote')">Commercial Cleaning (Office)</button>
+          <button class="option-btn" onclick="setCleaningType('Pre-sale cleaning','Free quote')">Pre-Sale Cleaning</button>
         </div>
         <div class="step-actions"><button class="btn-back" onclick="goStep('category')">← Back</button></div>
       </div>
@@ -420,8 +420,8 @@ footer{padding:30px 6vw;border-top:2px solid var(--line);display:flex;justify-co
       <!-- STEP 1d-2: cleaning addons -->
       <div class="step" data-step="cleaning-addons">
         <div class="step-label">Add-ons</div>
-        <div class="checkbox-row"><input type="checkbox" id="addon-windows"><label for="addon-windows">Window washing (+$30)</label></div>
-        <div class="checkbox-row"><input type="checkbox" id="addon-fridge"><label for="addon-fridge">Fridge interior (+$25)</label></div>
+        <div class="checkbox-row"><input type="checkbox" id="addon-windows"><label for="addon-windows">Window washing</label></div>
+        <div class="checkbox-row"><input type="checkbox" id="addon-fridge"><label for="addon-fridge">Fridge interior</label></div>
         <div class="step-actions">
           <button class="btn-back" onclick="goStep('cleaning-type')">← Back</button>
           <button class="btn-submit" onclick="confirmCleaning()">Next →</button>
@@ -717,8 +717,8 @@ let cleaningType = null; let cleaningPrice = null;
 function setCleaningType(t, price){ cleaningType = t; cleaningPrice = price; lastOptionStep='cleaning-addons'; goStep('cleaning-addons'); }
 function confirmCleaning(){
   const addons = [];
-  if(document.getElementById('addon-windows').checked) addons.push('windows +$30');
-  if(document.getElementById('addon-fridge').checked) addons.push('fridge +$25');
+  if(document.getElementById('addon-windows').checked) addons.push('windows');
+  if(document.getElementById('addon-fridge').checked) addons.push('fridge');
   const label = cleaningType + (addons.length ? ' + ' + addons.join(', ') : '');
   selectDetail(label, cleaningPrice);
 }

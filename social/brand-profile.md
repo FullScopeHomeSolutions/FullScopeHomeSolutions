@@ -113,7 +113,18 @@ _Last updated: 2026-12-03_
 
 ---
 
-## 10. Example Posts We Like (style targets)
+## 10. Current State (starting point)
+
+- **Social media:** Zero presence — accounts not yet created
+- **Photos:** Site uses stock photos (Unsplash). No real job photos yet.
+- **Reviews/testimonials:** None on site. Must be collected from real clients.
+- **About/owner story:** Not on site. TBD.
+
+**First real-world action before content can scale:** Start photographing every job (before + after). Phone camera is enough.
+
+---
+
+## 11. Example Posts We Like (style targets)
 
 - Satisfying before/after Reels with text overlay and no music needed (result speaks for itself)
 - "Here's what a $150 furniture assembly job looks like" — honest, specific, visual
